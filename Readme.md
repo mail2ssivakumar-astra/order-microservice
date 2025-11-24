@@ -213,4 +213,3 @@ Push to the **`master`** branch. The job:
 * [ ] Runner can use DinD (and `docker info` succeeds)
 
 That’s it! Commit the pipeline and push to `master` to build and publish your image to ECR.
-Hello.
